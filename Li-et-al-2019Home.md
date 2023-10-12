@@ -215,7 +215,7 @@ hic_df<-qs::qread('hic_df.qs')
 head(hic_df)
 ```
 
-![hic_df_head](https://github.com/keleslab/Muscle/tree/main/figures/hic_df_head_Li.png)
+![hic_df_head](https://github.com/keleslab/Muscle/blob/main/figures/hic_df_head_Li.png)
 
 
 
@@ -228,7 +228,7 @@ data_methyl_CG<-qs::qread('data_methyl_CG.qs')
 head(data_methyl_CG)
 ```
 
-![hic_df_head](https://github.com/keleslab/Muscle/tree/main/figures/data_methyl_CG_head_Li.png)
+![hic_df_head](https://github.com/keleslab/Muscle/blob/main/figures/data_methyl_CG_head_Li.png)
 
 **data_methyl_CG.qs** is a mCG methylation matrix which is of size 'across all chromosome loci $\times$ cells'. Hence, each $(i,j)$ entry of the matrix denotes mCG DNA methylation level at locus $i$ and cell $j$.
 
@@ -280,6 +280,6 @@ print(Muscle_all)
 
 ```
 
-![Muscle_UMAP_example](https://github.com/keleslab/Muscle/tree/main/figures/Muscle_UMAP_example_Li.png)
+![Muscle_UMAP_example](https://github.com/keleslab/Muscle/blob/main/figures/Muscle_UMAP_example_Li.png)
 
 
